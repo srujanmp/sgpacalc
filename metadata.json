@@ -1,0 +1,5 @@
+{
+  "name": "ISE CGPA Calculator",
+  "description": "A specialized CGPA calculator for Information Science & Engineering students, supporting SGPA inputs for semesters 1-5 and subject-wise marks for semester 6.",
+  "requestFramePermissions": []
+}
